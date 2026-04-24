@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center><h1>FuturExpense</h1></center>
+   
+    <div class="container">
+        <div class="section" id="setTarget">Set Target</div>
+        <div class="content">
+            <form id="targetForm">
+                <label for="targetAmount">Target Amount:</label>
+                <input type="number" id="targetAmount" required>
+                <label for="duration">Duration (months):</label>
+                <input type="number" id="duration" required>
+                <button type="submit">Set Goal</button>
+            </form>
+        </div>
+
+        <div class="section" id="trackExpenses">Track Expenses</div>
+        <div class="content">
+            <form id="expenseForm">
+                <label for="date">Date:</label>
+                <input type="date" id="date" required>
+                <label for="amount">Amount:</label>
+                <input type="number" id="amount" required>
+                <label for="category">Category:</label>
+                <select id="category">
+                    <option>Apparel</option>
+                    <option>Beauty</option>
+                    <option>Cook</option>
+                    <option>Culture</option>
+                    <option>Documents</option>
+                    <option>Domestic Help</option>
+                    <option>Education</option>
+                    <option>Family</option>
+                    <option>Festivals</option>
+                    <option>Food</option>
+                    <option>Garbage Disposal</option>
+                    <option>Gift</option>
+                    <option>Grooming</option>
+                    <option>Heathcare</option>
+                    <option>Household</option>
+                    <option>Investments</option>
+                    <option>Miscellaneous</option>
+                    <option>Money Transfer</option>
+                    <option>Public Provident Fund</option>
+                    <option>Recurring Deposit</option>
+                    <option>Rent</option>
+                    <option>Self Development</option>
+                    <option>Social Life</option>
+                    <option>Subscriptions</option>
+                    <option>Tourism</option>
+                    <option>Transportation</option>
+                    <option>Water</option>
+                    
+                </select>
+                <div>
+                    <label><input type="radio" name="entryType" value="Income" checked> Income</label>
+                    <label><input type="radio" name="entryType" value="Expense"> Expense</label>
+                </div>
+                <button type="submit">Add Record</button>
+            </form>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Amount</th>
+                        <th>Category</th>
+                        <th>Type</th>
+                    </tr>
+                </thead>
+                <tbody id="expenseTableBody"></tbody>
+            </table>
+        </div>
+
+        <div class="section" id="predictiveInsights">Predictive Insights</div>
+        <div class="content">
+            <p id="predictionResult">Predictions will be displayed here after model processing.</p>
+        </div>
+
+        <div class="section" id="analytics">Analytics</div>
+        <div class="content">
+            <canvas id="categoryChart"></canvas>
+            <canvas id="incomeExpenseChart"></canvas>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+# Model files
+*.pkl
+
+# Data files
+*.csv
+*.xlsx
+
+# Power BI
+*.pbix
+
+# Documents
+*.docx
+*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Old project folders
+financeproject/
+project/
+completed/
+
+# Root level old files
+app.py
+sd.py
+inflation_ind.*
+
+# Unused files in new/
+new/datasets/
+new/uncleaned/
+new/encoded_dataset.csv
+new/cleaning code/
+new/cleaningcombine.py
+new/combine.py
